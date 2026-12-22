@@ -1,13 +1,15 @@
 <div align="center">
 
-# 🌌 NightHolo
+# 🌌 NightHolo Free
 
 **Hologramas con texto, imagen y acciones al hacer clic.**
+
+🆓 **Versión gratis (Free).** Existe una versión Pro de pago con imágenes más realistas.
 
 ![Paper](https://img.shields.io/badge/Paper-1.21%2B-a855f7?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-21%2B-6366f1?style=flat-square)
 ![Version](https://img.shields.io/badge/versi%C3%B3n-1.3.0-22c55e?style=flat-square)
-![Precio](https://img.shields.io/badge/precio-gratis-f472b6?style=flat-square)
+![Precio](https://img.shields.io/badge/precio-GRATIS%20%7C%20FREE-f472b6?style=flat-square)
 
 </div>
 
@@ -94,6 +96,6 @@ El `.jar` queda en `target/`.
 
 <div align="center">
 
-Hecho por **NightFox** · Gratis para todos
+Hecho por **NightFox** · Versión Free · Gratis para todos
 
 </div>
