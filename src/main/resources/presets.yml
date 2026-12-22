@@ -1,0 +1,107 @@
+prefix: "<gradient:#a855f7:#6366f1><bold>NightHolo</bold></gradient> <dark_gray>»</dark_gray>"
+
+config-version: 4
+
+cooldown: 1.2
+
+sound:
+  key: entity.experience_orb.pickup
+  volume: 1.0
+  pitch: 1.4
+
+line-height: 0.25
+
+image:
+  size: 1.6
+  grid: 96
+  seamless: true
+  fit: cover
+  enhance: true
+  brightness: 1.25
+  saturation: 1.15
+  sharpen: 0.35
+  pixel: "█"
+  char-width: 8
+  char-height: 9
+  background: "101010"
+
+live:
+  interval: 40
+
+hitbox:
+  mode: ray
+  width: 1.0
+  height: 1.0
+
+messages:
+  no-permission: "<prefix> <red>No tienes permiso para usar este holograma."
+  pro-only: "<prefix> <red>Esta función es de <gold>NightHolo Pro</gold>."
+  clicked: "<#a855f7>✦</#a855f7> <gray>Holograma <white><id></white>"
+  url: "<prefix> <aqua><underlined>Pulsa aquí para abrir el enlace</underlined></aqua> <dark_gray>(<url>)</dark_gray>"
+  usage: >-
+    <newline><gradient:#a855f7:#6366f1><bold>✦ NightHolo</bold></gradient> <dark_gray>· <gray>Comandos
+    <newline><dark_gray>━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    <newline><light_purple>▸ <white>/nh create <aqua>[id] [preset] <dark_gray>- <gray>crea un holograma aquí
+    <newline><light_purple>▸ <white>/nh remove <aqua>[id] <dark_gray>- <gray>lo borra
+    <newline><light_purple>▸ <white>/nh move <aqua>[id] <dark_gray>- <gray>lo mueve a tu posición
+    <newline><light_purple>▸ <white>/nh setline <aqua>[id] [n] [texto] <dark_gray>- <gray>cambia una línea
+    <newline><light_purple>▸ <white>/nh setaction <aqua>[id] [n] [acción] <dark_gray>- <gray>pone una acción
+    <newline><light_purple>▸ <white>/nh setimage <aqua>[id] [archivo|url|none] <dark_gray>- <gray>pone la imagen
+    <newline><light_purple>▸ <white>/nh cooldown <aqua>[id] [5s|5m|1h|off] <dark_gray>- <gray>tiempo de espera entre clics<pro>
+    <newline><light_purple>▸ <white>/nh personal <aqua>[id] [on|off] <dark_gray>- <gray>cada jugador ve su texto<pro>
+    <newline><light_purple>▸ <white>/nh item <aqua>[id] [objeto|none] <dark_gray>- <gray>objeto 3D que gira<pro>
+    <newline><light_purple>▸ <white>/nh list <dark_gray>- <gray>lista los hologramas
+    <newline><light_purple>▸ <white>/nh pack <dark_gray>- <gray>imágenes en alta calidad y GIF<pro>
+    <newline><light_purple>▸ <white>/nh reload <dark_gray>- <gray>recarga todo
+    <newline><dark_gray>━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  players-only: "<prefix> <red>Este comando solo lo puede usar un jugador."
+  bad-id: "<prefix> <red>El id solo puede tener letras minúsculas, números, guion y guion bajo (máximo 32)."
+  bad-preset: "<prefix> <red>Ese preset no existe."
+  bad-index: "<prefix> <red>Número de línea no válido. Usa un número existente, uno más para añadir, o <white>-</white> como texto para borrar."
+  not-found: "<prefix> <red>No existe el holograma <white><id></white>."
+  exists: "<prefix> <red>Ya existe el holograma <white><id></white>."
+  created: "<prefix> <green>Holograma <white><id></white> creado donde estás."
+  removed: "<prefix> <green>Holograma <white><id></white> eliminado."
+  moved: "<prefix> <green>Holograma <white><id></white> movido a tu posición."
+  line-set: "<prefix> <green>Línea de <white><id></white> actualizada."
+  action-set: "<prefix> <green>Acción de <white><id></white> actualizada."
+  image-set: "<prefix> <green>Imagen de <white><id></white> actualizada."
+  reloaded: "<prefix> <green>Recargado: <white><count></white> hologramas."
+  list-header: "<prefix> <gray>Hologramas (<white><count></white>):"
+  list-entry: "<dark_gray> •</dark_gray> <white><id></white> <gray><world> <x> <y> <z>"
+
+presets:
+  default:
+    lines:
+      - "<gradient:#a855f7:#6366f1><bold>NightHolo</bold></gradient>"
+      - "<gray>Haz clic para interactuar"
+    actions:
+      - "[MESSAGE] <prefix> <gray>Hola <white><player></white>, bienvenido."
+    image: ""
+  bienvenida:
+    lines:
+      - "<gradient:#f472b6:#a855f7><bold>Bienvenido a VegaMC</bold></gradient>"
+      - "<gray>Pulsa para ver el discord"
+    actions:
+      - "[MESSAGE] <prefix> <gray>Disfruta tu estancia, <white><player></white>."
+      - "[URL] https://discord.com"
+    image: ""
+  menu:
+    lines:
+      - "<gradient:#38bdf8:#6366f1><bold>Menú principal</bold></gradient>"
+      - "<gray>Clic para abrir"
+    actions:
+      - "[DELUXEMENU] principal"
+    image: ""
+  ranking-hunt:
+    lines:
+      - "<gradient:#f59e0b:#ef4444><bold>TOP CAZADORES</bold></gradient>"
+      - "<gray>Cabezas encontradas"
+      - "<gold>1. <white>%nighthunt_top_1_name% <dark_gray>- <yellow>%nighthunt_top_1_found%"
+      - "<gray>2. <white>%nighthunt_top_2_name% <dark_gray>- <yellow>%nighthunt_top_2_found%"
+      - "<#cd7f32>3. <white>%nighthunt_top_3_name% <dark_gray>- <yellow>%nighthunt_top_3_found%"
+      - "<dark_gray>4. <white>%nighthunt_top_4_name% <dark_gray>- <yellow>%nighthunt_top_4_found%"
+      - "<dark_gray>5. <white>%nighthunt_top_5_name% <dark_gray>- <yellow>%nighthunt_top_5_found%"
+      - "<dark_gray>Hay %nighthunt_total% cabezas en el mapa"
+    actions: []
+    image: ""

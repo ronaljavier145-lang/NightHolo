@@ -1,0 +1,16 @@
+name: NightHolo
+version: '${project.version}'
+main: net.nightfox.nightholo.NightHoloPlugin
+api-version: "1.21"
+softdepend: [PlaceholderAPI]
+description: Hologramas con imagen, hitbox y acciones al hacer clic
+commands:
+  nightholo:
+    aliases: [nh]
+    description: Administra los hologramas
+    usage: /<command> create|remove|move|setline|setaction|setimage|reload|list
+    permission: nightholo.admin
+permissions:
+  nightholo.admin:
+    description: Permite administrar los hologramas
+    default: op
