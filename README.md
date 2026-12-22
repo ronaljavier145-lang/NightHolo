@@ -23,13 +23,14 @@ Hologramas hechos con las pantallas de texto de Minecraft. Pones texto con color
 
 ![Holograma con imagen](imagenes/nightholo-imagen.png)
 
-*Texto con degradado, imagen y texto vivo (%online%).*
+*Texto con degradado, imagen y texto vivo (`%online%`).*
 
 ![Clic en el holograma](imagenes/nightholo-clic.png)
 
 *Al hacer clic suena un sonido, sale un mensaje y se ejecutan las acciones.*
 
 </div>
+
 ## 🚀 Características
 
 - 📝 Texto con colores y degradados (MiniMessage)
