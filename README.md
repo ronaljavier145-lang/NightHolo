@@ -17,6 +17,19 @@
 
 Hologramas hechos con las pantallas de texto de Minecraft. Pones texto con colores, una imagen y acciones, y el jugador solo tiene que hacerle clic. Sin armor stands y sin pack de recursos.
 
+## 📸 Así se ve
+
+<div align="center">
+
+![Holograma con imagen](imagenes/nightholo-imagen.png)
+
+*Texto con degradado, imagen y texto vivo (%online%).*
+
+![Clic en el holograma](imagenes/nightholo-clic.png)
+
+*Al hacer clic suena un sonido, sale un mensaje y se ejecutan las acciones.*
+
+</div>
 ## 🚀 Características
 
 - 📝 Texto con colores y degradados (MiniMessage)
